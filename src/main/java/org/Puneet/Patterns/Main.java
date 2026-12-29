@@ -1,0 +1,19 @@
+package org.Puneet.Patterns;
+
+// Patterns = nested loops
+// 1. Outer loop: count the number of lines (rows).
+// 2. Inner loop: focus on the columns and connect them to the current row.
+// 3. Print the characters (like *) inside the inner loop.
+// 4. After the inner loop, move to a new line.
+// 5. Observe symmetry (optional): useful for patterns like pyramids and diamonds.
+
+
+public class Main {
+    public static void main(String[] args) {
+        First_Pattern_Square square = new First_Pattern_Square();
+        square.solution(4);
+        System.out.println();
+        Right_Angled_Triangle right_triangle = new Right_Angled_Triangle();
+        right_triangle.solution(4);
+    }
+}
