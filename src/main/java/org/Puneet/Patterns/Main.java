@@ -21,5 +21,9 @@ public class Main {
         System.out.println();
         Numaric_Triangle triangle = new Numaric_Triangle();
         triangle.solution(5);
+
+        System.out.println();
+        triangle.solution1(5);
+
     }
 }
