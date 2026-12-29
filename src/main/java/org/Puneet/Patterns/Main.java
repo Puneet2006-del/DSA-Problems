@@ -10,10 +10,16 @@ package org.Puneet.Patterns;
 
 public class Main {
     public static void main(String[] args) {
+
         First_Pattern_Square square = new First_Pattern_Square();
         square.solution(4);
+
         System.out.println();
         Right_Angled_Triangle right_triangle = new Right_Angled_Triangle();
         right_triangle.solution(4);
+
+        System.out.println();
+        Numaric_Triangle triangle = new Numaric_Triangle();
+        triangle.solution(5);
     }
 }
