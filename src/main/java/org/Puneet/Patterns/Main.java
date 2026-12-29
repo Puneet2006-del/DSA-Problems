@@ -25,5 +25,13 @@ public class Main {
         System.out.println();
         triangle.solution1(5);
 
+        System.out.println();
+        Reverse_Triangle r_triangle = new Reverse_Triangle();
+        r_triangle.solution(5);
+
+        System.out.println();
+        Reverse_Numaric_Triangle r_n_triangle = new Reverse_Numaric_Triangle();
+        r_n_triangle.solution(5);
+
     }
 }
