@@ -37,5 +37,9 @@ public class Main {
         Pyramid pyramid = new Pyramid();
         pyramid.solution(5);
 
+        System.out.println();
+        Reverse_Pyramid r_pyramid = new Reverse_Pyramid();
+        r_pyramid.solution(5);
+
     }
 }

@@ -18,8 +18,4 @@ public class Reverse_Pyramid {
         }
     }
 
-    public static void main(String[] args) {
-        Reverse_Pyramid pyramid = new Reverse_Pyramid();
-        pyramid.solution(5);
-    }
 }
