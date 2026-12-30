@@ -8,7 +8,5 @@ public class Diamond {
         r_pyramid.solution(n);
     }
 
-    public static void main(String[] args) {
-        Diamond.solution(5);
-    }
+
 }

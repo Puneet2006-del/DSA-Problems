@@ -41,5 +41,11 @@ public class Main {
         Reverse_Pyramid r_pyramid = new Reverse_Pyramid();
         r_pyramid.solution(5);
 
+        System.out.println();
+        Diamond.solution(5);
+
+        System.out.println();
+        Binary_Triangle b_triangle = new Binary_Triangle();
+        b_triangle.solution(5);
     }
 }
