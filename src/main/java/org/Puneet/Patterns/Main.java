@@ -47,5 +47,9 @@ public class Main {
         System.out.println();
         Binary_Triangle b_triangle = new Binary_Triangle();
         b_triangle.solution(5);
+
+        System.out.println();
+        Char_Triangle charTriangle = new Char_Triangle();
+        charTriangle.solution(4);
     }
 }
