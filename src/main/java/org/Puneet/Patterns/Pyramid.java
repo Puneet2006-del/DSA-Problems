@@ -16,10 +16,4 @@ public class Pyramid {
             System.out.println();
         }
     }
-
-    public static void main(String[] args) {
-        Pyramid pyramid = new Pyramid();
-        pyramid.solution(5);
-    }
-
 }

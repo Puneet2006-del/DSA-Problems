@@ -33,5 +33,9 @@ public class Main {
         Reverse_Numaric_Triangle r_n_triangle = new Reverse_Numaric_Triangle();
         r_n_triangle.solution(5);
 
+        System.out.println();
+        Pyramid pyramid = new Pyramid();
+        pyramid.solution(5);
+
     }
 }
