@@ -55,5 +55,9 @@ public class Main {
         System.out.println();
         Inverted_Char_Triangle invertedCharTriangle = new Inverted_Char_Triangle();
         invertedCharTriangle.solution(5);
+
+        System.out.println();
+        Row_Character_Triangle rowCharacterTriangle = new Row_Character_Triangle();
+        rowCharacterTriangle.solution(4);
     }
 }
