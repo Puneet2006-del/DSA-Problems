@@ -7,9 +7,6 @@ public class Char_Triangle {
         12    21
         123  321
         12344321
-
-
-
      */
 
 
