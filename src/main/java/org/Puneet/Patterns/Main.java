@@ -71,5 +71,9 @@ public class Main {
         System.out.println();
         Reverse_Char_Triangle reverseCharTriangle = new Reverse_Char_Triangle();
         reverseCharTriangle.solution(5);
+
+        System.out.println();
+        Diamond_Stars diamondStars = new Diamond_Stars();
+        diamondStars.solution(4);
     }
 }
