@@ -9,6 +9,5 @@ public class Row_Character_Triangle {
             }
             System.out.println();
         }
-
     }
 }
