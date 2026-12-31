@@ -10,9 +10,4 @@ public class Char_Pyramid2 {
             System.out.println();
         }
     }
-
-    public static void main(String[] args) {
-        Char_Pyramid2 charPyramid2 = new Char_Pyramid2();
-        charPyramid2.solution(5);
-    }
 }

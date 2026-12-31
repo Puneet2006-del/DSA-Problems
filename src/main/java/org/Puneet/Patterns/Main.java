@@ -59,5 +59,17 @@ public class Main {
         System.out.println();
         Row_Character_Triangle rowCharacterTriangle = new Row_Character_Triangle();
         rowCharacterTriangle.solution(4);
+
+        System.out.println();
+        Char_Pyramid charPyramid = new Char_Pyramid();
+        charPyramid.solution(5);
+
+        System.out.println();
+        Char_Pyramid2 charPyramid2 = new Char_Pyramid2();
+        charPyramid2.solution(5);
+
+        System.out.println();
+        Reverse_Char_Triangle reverseCharTriangle = new Reverse_Char_Triangle();
+        reverseCharTriangle.solution(5);
     }
 }
