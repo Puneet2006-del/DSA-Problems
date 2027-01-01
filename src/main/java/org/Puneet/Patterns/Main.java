@@ -79,5 +79,9 @@ public class Main {
         System.out.println();
         Core_ButterFly_Pattern coreButterFlyPattern = new Core_ButterFly_Pattern();
         coreButterFlyPattern.solution(5);
+
+        System.out.println();
+        Core_Matrix_Square coreMatrixSquare = new Core_Matrix_Square();
+        coreMatrixSquare.solution(4);
     }
 }
