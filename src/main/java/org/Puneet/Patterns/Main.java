@@ -75,5 +75,9 @@ public class Main {
         System.out.println();
         Diamond_Stars diamondStars = new Diamond_Stars();
         diamondStars.solution(4);
+
+        System.out.println();
+        Core_ButterFly_Pattern coreButterFlyPattern = new Core_ButterFly_Pattern();
+        coreButterFlyPattern.solution(5);
     }
 }
